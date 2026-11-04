@@ -12,14 +12,14 @@ cask "launchpad" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Launchpad.app"
 
   # Only needed while the app is unsigned/not notarized
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Launchpad.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/Launchpad.app"]
   end
 
   zap trash: "~/Library/Preferences/com.drclcomputers.Launchpad.plist"
