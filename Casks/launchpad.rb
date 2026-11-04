@@ -1,6 +1,6 @@
 cask launchpad do
   version 2.7.3
-  sha256 PASTE_SHA256_HERE
+  sha256 cc6030cb5513c480cf2f9d70408491786e1c44b19b4171c9e9bb093f6bb31f4d
 
   url https://github.com/drclcomputers/Launchpad/releases/download/v#{version}/Launchpad.zip
   name Launchpad
