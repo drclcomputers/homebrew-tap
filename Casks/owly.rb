@@ -1,6 +1,6 @@
 cask "owly" do
-  version "2.0"
-  sha256 "d3c693018fbb86252f1ea2a9d477a00cfe72a0d6de77c60e459d63ab8faec141"
+  version "2.0.1"
+  sha256 "b616bdcd03f1e3c1250f8bd86d89ed17e1ee24f2841dc171e115be9182c76d50"
 
   url "https://github.com/drclcomputers/Owly/releases/download/v#{version}/Owly.zip"
   name "Owly"
